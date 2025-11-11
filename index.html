@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Combat Bullying - Salesiano Santa Rosa</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light text-dark">
+  <header class="bg-primary text-white py-4 mb-4">
+    <div class="container text-center">
+      <img class="img-fluid rounded" src="./fotos/combatB-removebg-preview.png" alt="Combat Bullying" style="width: 100px;">
+        <h1 class="fw-bold">Combat Bullying</h1>
+      <h5>CEP Salesiano Santa Rosa – Huancayo</h5>
+      <p class="lead">Espacio seguro para conocer, comprender y reportar conductas de acoso. Aquí encontrarás información, experiencias y un formulario para enviar quejas de forma confidencial.</p>
+    </div>
+    
+  </header>
+
+  <main class="container">
+    <div class="row g-4">
+      <div class="col-lg-8">
+        <div class="card p-4 mb-4">
+          <h2 class="text-primary">Introducción</h2>
+          <p>El bullying afecta el bienestar emocional y el rendimiento escolar. En este espacio explicamos qué es, recogemos testimonios y proponemos vías seguras para reportarlo. Nuestro enfoque sigue principios salesianos: respeto, solidaridad y acompañamiento.</p>
+        </div>
+
+        <div class="card p-4 mb-4">
+          <h3 class="text-primary">Experiencias y testimonios</h3>
+          <p>Las imágenes que verás son ilustrativas y pueden reemplazarse por fotografías del colegio con autorización.</p>
+          <div class="row g-4">
+                <figure class="col-md-4 col-6"><img class="img-fluid rounded" src="https://e-an.americatv.com.pe/util-e-interesante-que-hacer-si-golpean-mi-hijo-colegio-n461545-938x528-1008218.jpg" alt="¿Que hacer si golepan a un estudiante?"><figcaption style="font-size: 10px;">Una situación muy frecuente entre los alumnos es el conflicto que se puede crear durante un juego o incluso en una situación cotidiana, lo que puede terminar en golpes y llanto. Por ello, los padres, deben cultivar la comunicación asertiva en los hijos.</figcaption></figure>
+                <figure class="col-md-4 col-6"><img class="img-fluid rounded" src="https://www.hola.com/horizon/landscape/6d5e39ccf0d3-ni-o-triste-en-el-colegio.jpg?im=Resize=(960),type=downsize" alt="Cómo puedo ayudar a mi compañero si se siente rechazado por sus compañeros de clase"><figcaption style="font-size: 10px;">Alumnos que se sienten rechazados por sus compañeros de clase</figcaption></figure>          
+                <figure class="col-md-4 col-6"><img class="img-fluid rounded"src="https://www.hola.com/horizon/landscape/cb8a5ad9becb-c-mo-ense-ar-a-nuestros-hijos-a-enfrentarse-a-las-burlas.jpg?im=Resize=(960),type=downsize" alt="Burlas de otros estudiantes"><figcaption style="font-size: 10px;">Existen burlas que hacen reír a todos, incluso al que la recibe y son, paradójicamente, positivas, ya que favorecen el desarrollo de habilidades sociales y el poder relacionarse adecuadamente con otras personas en el futuro. No obstante, hay burlas que buscan causar daño y hacer sentirse mal a otro.</figcaption></figure>                
+                <figure class="col-md-4 col-6"><img class="img-fluid rounded" src="https://cuidateplus.marca.com/sites/default/files/styles/natural/public/cms/2024-05/acoso-escolar.jpg.webp?itok=pePBu4De" alt="Quitando cosas de los estudiantes"><figcaption style="font-size: 10px;">En muchas ocasiones se presentan incidencias donde algunos alumnos vienen quitando las cosas del compañero de clase</figcaption></figure>          
+                <figure class="col-md-4 col-6"><img class="img-fluid rounded" src="https://www.unesco.org/sites/default/files/styles/paragraph_medium_desktop/article/2022-10/school%20bullying-c-myboys.me-Shutterstock.jpg.webp?itok=TgsQ12sy" alt="Quitando cosas de los estudiantes"><figcaption style="font-size: 10px;">La violencia escolar se refiere a todas las formas de violencia que tienen lugar en las escuelas y sus alrededores y que son experimentadas por los y las estudiantes y perpetradas por otros y otras estudiantes, docentes y otro personal escolar.</figcaption></figure>          
+                <figure class="col-md-4 col-6"><img class="img-fluid rounded" src="https://www.humanium.org/es/wp-content/uploads/2021/02/shutterstock_1503499058-830x550.jpg" alt="Quitando cosas de los estudiantes"><figcaption style="font-size: 10px;">El bullying en las escuelas puede adoptar muchas formas, que van desde la violencia física, la violencia sexual a la violencia psicológica, y a menudo resulta en actos de intimidación y represión.</figcaption></figure>          
+          </div>
+        </div>
+
+        <div class="card p-4 mb-4">
+          <h3 class="text-primary">Importancia del ataque contra el bullying</h3>
+          <ul class="list-group list-group-flush">
+            <li class="list-group-item">Consecuencias emocionales: ansiedad, baja autoestima y depresión.</li>
+            <li class="list-group-item">Consecuencias académicas: ausentismo, bajo rendimiento y desmotivación.</li>
+            <li class="list-group-item">Consecuencias sociales: aislamiento, pérdida de redes de apoyo y normalización de la violencia.</li>
+            <li class="list-group-item">Responsabilidad institucional: la comunidad educativa debe prevenir, detectar y reparar.</li>
+          </ul>
+        </div>
+
+        
+        <div class="card p-4 mb-4">
+          <h2 class="text-primary">Formulario de Quejas</h2>
+          <p>Envía tu queja o reporte de forma confidencial. Puedes hacerlo anónimamente. Las quejas serán enviadas al correo <strong>alu002063@salesianoshuancayo.edu.pe</strong>.</p>
+          <form id="complaintForm" onsubmit="return handleSubmit(e)">
+          <!--<form class="formulario" action="https://formsubmit.co/atquis@hotmail.com" method="POST">-->
+            <div class="row mb-3">
+              <div class="col-md-6">
+                <label for="name" class="form-label">Nombre completo</label>
+                <input type="text" class="form-control" id="name" placeholder="Tu nombre (opcional)">
+              </div>
+              <div class="col-md-6">
+                <label for="grade" class="form-label">Grado / Aula</label>
+                <input type="text" class="form-control" id="grade" placeholder="Ej: 1° Secundaria - C">
+              </div>
+            </div>
+            <div class="row mb-3">
+              <div class="col-md-6">
+                <label for="email" class="form-label">Correo electrónico</label>
+                <input type="email" class="form-control" id="email" placeholder="tu@ejemplo.com">
+              </div>
+              <div class="col-md-6">
+                <label for="type" class="form-label">Tipo de incidente</label>
+                <select id="type" class="form-select">
+                  <option>Verbal</option>
+                  <option>Físico</option>
+                  <option>Social / Exclusión</option>
+                  <option>Ciberacoso</option>
+                  <option>Otro</option>
+                </select>
+              </div>
+            </div>
+            <div class="mb-3">
+              <label for="description" class="form-label">Descripción</label>
+              <textarea id="description" class="form-control" rows="4" placeholder="Describe el incidente..."></textarea>
+            </div>
+            <div class="form-check mb-3">
+              <input class="form-check-input" type="checkbox" id="anonymous">
+              <label class="form-check-label" for="anonymous">Enviar como anónimo</label>
+            </div>
+            <button type="submit" class="btn btn-primary">Enviar queja</button>
+            <!--<button type="submit" class="btn btn-primary" onclick="abrirconfirmacion()" id="enviar">Enviar queja</button>-->
+            <p id="status" class="mt-2 text-muted"></p>
+          </form>
+        </div>
+      </div>
+
+      <div class="col-lg-4">
+        <div class="card p-4 mb-4">
+          <h4 class="text-primary">Centro de Quejas — CECASE</h4>
+          <p>Canal seguro y confidencial para recibir reportes y acompañamiento. Atención: psicólogo escolar, tutores y mediadores estudiantiles.</p>
+          <ul class="list-unstyled">
+            <li><strong>Horario:</strong> Lunes a viernes, 8:00–16:00</li>
+            <li><strong>Dirección:</strong> Oficina de Orientación</li>
+            <li><strong>Correo:</strong> <a href="mailto:alu002063@salesianoshuancayo.edu.pe">alu002063@salesianoshuancayo.edu.pe</a></li>
+          </ul>
+        </div>
+
+        <div class="card p-4 mb-4">
+          <h5 class="text-primary">Integrantes del equipo</h5>
+          <p>El equipo está intregrado por los alumnos del 1ro "C", y te apoyará en combatir el bullying.</p>
+          <ul>
+            <li>HIDALGO ZELAYA, Renato Adrian</li>
+            <li>RUIZ VALENCIA, Dhaygon Isaias</li>
+            <li>QUISPE DE LA VEGA, Francesco Valentino</li>
+            <li>SANTA MARIA LEON, Leonardo Arturo</li>
+            <li>LAZO LEON, Angel Sebastian</li>
+          </ul>
+          <img class="img-fluid rounded"src="./fotos/EquipoB.jpeg" alt="Equipo">
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="text-center py-4 bg-white mt-4 border-top">
+    © CEP Salesiano Santa Rosa Huancayo — Espacio de prevención y acompañamiento
+  </footer>
+
+  <script>
+    function handleSubmit(e){
+      e.preventDefault();
+      const emailDest='atquis@hotmail.com';
+      const name=document.getElementById('name').value||'Anónimo';
+      const grade=document.getElementById('grade').value||'No indicado';
+      const email=document.getElementById('email').value||'No proporcionado';
+      const type=document.getElementById('type').value;
+      const desc=document.getElementById('description').value.trim();
+      if(!desc){document.getElementById('status').textContent='Por favor, describe el incidente.';return false;}
+      const subject=encodeURIComponent('Reporte de Bullying - Colegio Salesiano Santa Rosa');
+      const body=encodeURIComponent(`Nombre: ${name}\nCorreo: ${email}\nGrado/Aula: ${grade}\nTipo: ${type}\n\nDescripción:\n${desc}`);
+      window.location.href=`mailto:${emailDest}?subject=${subject}&body=${body}`;
+      document.getElementById('status').textContent='Se ha abierto tu cliente de correo para enviar el reporte.';
+    }
+    
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
